@@ -200,3 +200,20 @@ footer p {
     font-size: 0.92rem;
     color: #cbd5e1;
 }
+
+.video-figure {
+    margin: 20px auto;
+    width: 100%;
+}
+
+.video-figure iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+}
+
+.video-figure figcaption {
+    text-align: center;
+    margin-top: 10px;
+}
